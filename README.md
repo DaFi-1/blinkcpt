@@ -2,19 +2,12 @@
 
 Autocomplete plugin for Neovim. Opens completion menu automatically as you type.
 
-## Features
-
-- Triggers completion on every alphanumeric character
-- Skips completion after abbreviation expansion
-- Enter confirms selection, Esc confirms and exits insert mode
-- No dependencies, uses native Neovim completion
-
 ## Installation
 
 ### lazy.nvim
 
 ```lua
-{ "DaFi-1/blinkcpt", config = function() require("blinkcpt").setup() end }
+{ "DaFi-1/blinkcpt" }
 ```
 
 ### Without plugin manager
@@ -22,7 +15,7 @@ Autocomplete plugin for Neovim. Opens completion menu automatically as you type.
 Copy `lua/blinkcpt/init.lua` to `~/.config/nvim/lua/blinkcpt/init.lua` and add:
 
 ```lua
-require("blinkcpt").setup()
+require("blinkcpt")
 ```
 
 ## Usage
